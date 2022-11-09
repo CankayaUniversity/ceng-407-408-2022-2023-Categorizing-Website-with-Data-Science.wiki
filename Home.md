@@ -17,6 +17,5 @@ Welcome to the ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science wik
 
 * [Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Project-Work-Plan)
 
-* [Literature Review]
-
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review)
 
