@@ -1,11 +1,11 @@
 Welcome to the ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science wiki!
 
-Advisor
+# Advisor
 
 -[Nurdan Saran](http://academic.cankaya.edu.tr/~buz/) & [Sevgi Koyuncu Tunç](sevgik@cankaya.edu.tr)
 
 
-Team Members
+# Team Members
 
 -[Beril Erken](https://github.com/berilerken)
 
@@ -13,7 +13,7 @@ Team Members
 
 -[Yasmin Çınar](https://github.com/yasuolina)
 
-Contents
+# Contents
 
 -[Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Project-Work-Plan)
 
