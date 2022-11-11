@@ -1,12 +1,12 @@
 
-> > > > > > > > > > > > > > > > > > > > > # CATEGORIZING WEBSITE WITH DATA SCIENCE
+ # CATEGORIZING WEBSITE WITH DATA SCIENCE
 
 
-> > > > > > > > > > > > > > > > > > > > > Beril ERKEN, Gözde ATAÇ and Yasmin ÇINAR
-> > > > > > > > > > > > > > > > > > > > > {c1928015, c1911010, c1928009}@student.cankaya.edu.tr
+Beril ERKEN, Gözde ATAÇ and Yasmin ÇINAR
+{c1928015, c1911010, c1928009}@student.cankaya.edu.tr
 
-> > > > > > > > > > > > > > > > > > > > > Department of Computer Engineering and Software Engineering, University of Çankaya
-> > > > > > > > > > > > > > > > > > > > > Nov, 2022
+Department of Computer Engineering and Software Engineering, University of Çankaya
+Nov, 2022
 
 
 [## Abstract]()
