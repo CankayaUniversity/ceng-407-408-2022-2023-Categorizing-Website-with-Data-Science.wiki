@@ -11,9 +11,47 @@ _Department of Computer Engineering and Software Engineering, University of Çan
 _Nov, 2022_
 
 
+
+
+
+
 ## Abstract
 
+
+Nowadays, the internet and it’s usage have many treatments. Since there are so many harmful contents and crime based websites, especially young people 
+
+can be affected. The aim of our research project is to clarify and categorizing the contents of the websites via using Machine Learning methods. We 
+
+research some kind of common techniques from pre-works such as RNN, Naive Bayes, NLP and so on. With the results of these researches, we defined that 
+
+depending on the machine learning algorithm the success rate is changing. With the academic project we planned to increase the success rate with the best 
+
+machine learning method. There may be some kind of issues and challenges such as language structure problems and low success rate. For these problems we 
+
+have some kind of backup plans. 
+
+
+**keywords: Website classification, Data Science, Machine Learning, Website categorization**
+
+
 ## Öz
+
+
+Günümüzde internetin ve kullanımının birçok zararlı yönleri bulunmaktadır. Zararlı içerikler ve suç teşkil eden siteler çok fazla olduğu için özellikle
+
+gençler etkilenebilmektedir. Araştırma projemizin amacı, web sitelerinin içeriklerini Makine Öğrenimi yöntemlerini kullanarak netleştirmek ve kategorize
+
+etmektir. RNN, Naive Bayes, NLP vb. gibi ön çalışmalardan bazı ortak teknikleri yeniden araştırıyoruz. Bu araştırmaların sonuçlarıyla, makine öğrenmesi
+
+algoritmasına bağlı olarak başarı oranının değiştiğini gözlemledik. Akademik proje ile başarı oranını en iyi makine öğrenmesi yöntemiyle artırmayı
+
+planladık. Dil yapısı sorunları ve düşük başarı oranı gibi bazı sorunlar ve zorluklar olabilir. Bu sorunlar için bir tür alternatif planlarımız 
+
+bulunmaktadır.
+
+
+**Anahtar Kelimeler: Website kategorizasyonu, Veri Bilimi, Makine Öğrenmesi**
+
 
 ## 1.Introduction
 
@@ -33,13 +71,13 @@ _Nov, 2022_
 
 ## Comparisons of Common Techniques
 
-## Open Issues and Challenges]()
+## Open Issues and Challenges
 
-## Incremental Dataset]()
+## Incremental Dataset
 
-## 3.Conclusion]()
+## 3.Conclusion
 
-## REFERENCES] ()
+## REFERENCES
 
 [1] Aydın, K., (2020). Web içerik sınıflandırması için Makine öğrenmesi, İstanbul Teknik Üniversitesi, Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol, Aydın, 2020.
 [https://tez.yok.gov.tr/UlusalTezMerkezi/tezDetay.jsp?id=ElQL3k3qrpQhcsvMmA9ifA&no=NcwZqp-TcKOtiQd4GQjHKw]
