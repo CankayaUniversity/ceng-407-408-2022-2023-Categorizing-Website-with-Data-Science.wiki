@@ -39,7 +39,21 @@ Günümüzde internetin ve kullanımının birçok zararlı yönleri bulunmaktad
 
 ## 1.Introduction
 
+
+The growth of the Internet and its widespread use for new purposes day by day cause the number of websites with different content to increase rapidly. There are many web pages with harmful content as well as those with useful content. Since new ones are added to these web pages every day, people cannot determine the types of content manually, and administrative measures are insufficient to protect these sites from harm or waste of time. In addition, such categories constitute a crime in Turkey.
+
+
+Every Internet service provider serving in our country offers a number of secure internet solutions in order to take precautions against this situation. However, these solutions are neither comprehensive nor customizable.
+
+
+Another use case for website classification is marketing. For example, an advertiser can classify potential publishers into categories and then select those websites for placement of ads that are in the same category as the client which wants to place ads.
+The study aims to classify websites based on text using machine learning methods. This way, harmful web pages will be blocked, and the category structure will enable easier access to the searched result on the internet.
+
+
 ## 2.Paper Recommendation Methods
+
+In this literature review, pre-works are divided into 6 categories according to the type of Machine Learning Algorithms used and their success rates.
+
 
 ###  2.1 Website Categorization with 8 different Machine Learning Techniques
 
