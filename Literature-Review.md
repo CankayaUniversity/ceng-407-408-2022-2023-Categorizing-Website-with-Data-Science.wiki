@@ -59,7 +59,7 @@ In this literature review, pre-works are divided into 6 categories according to 
 ###  2.1 Website Categorization with 8 different Machine Learning Techniques
 
 
-In this study, the data sets of **30 thousand websites** were categorized by passing through the preprocessing stages. These categories belong to **17 tags** and **8 different Machine Learning Techniques** were used; Logistic Regression, Support Vector Machines, Decision Trees, Random Forest, Naive Bayes, Neural Networks, Nearest Neighborhood and One vs. All. Each technique has been tested with cross validation. In the study, relations between classes against correlation and overfitting problems were also examined. The success rate of this study was ** 84%**, and it was noted that the rate could be improved with deep learning and natural language processing techniques. However, this study analyzed experimental results according to the different Machine Learning Techniques as given in Figure 1.1 **[1]** .
+In this study, the data sets of **30 thousand websites** were categorized by passing through the preprocessing stages. These categories belong to **17 tags** and **8 different Machine Learning Techniques** were used; Logistic Regression, Support Vector Machines, Decision Trees, Random Forest, Naive Bayes, Neural Networks, Nearest Neighborhood and One vs. All. Each technique has been tested with cross validation. In the study, relations between classes against correlation and overfitting problems were also examined. The success rate of this study was ** 84%**, and it was noted that the rate could be improved with deep learning and natural language processing techniques. However, this study analyzed experimental results according to the different Machine Learning Techniques as given in Figure 1.1 [[1]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review#references).
 
 
 
@@ -73,21 +73,20 @@ In this study, the data sets of **30 thousand websites** were categorized by pas
 ###  2.2 Text classification of web based using with Turkish grammatical features
 
 
-In this study, a study was conducted that classifies news articles according to the Turkish language and it is stated that the success rate will **reach 92.73%** if the Naive Bayes method is used in the study **[2]** .
+In this study, a study was conducted that classifies news articles according to the Turkish language and it is stated that the success rate will **reach 92.73%** if the Naive Bayes method is used in the study [[2]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review#references).
 
 
 
 ###  2.3 Web Page classification using RNN
 
 
-n this study, a deep learning-based system has been developed for the classification of web pages. The meta tag information contained in the web page is used to classify a web page. The meta tags used are title, description and keywords. RNN based deep learning architecture was used during the tests. Transfer learning is the name given to the approach to building a machine learning model with the use of pre-trained parameters to solve a problem. The effect of using transfer learning on the system has also been examined. According to the results obtained, the success rate of the web page classification system is **approximately 85%**. It is not observed that transfer learning has a significant contribution to the success rates. However, the use of transfer learning has reduced the consumed system resources **[3]** .
-
+n this study, a deep learning-based system has been developed for the classification of web pages. The meta tag information contained in the web page is used to classify a web page. The meta tags used are title, description and keywords. RNN based deep learning architecture was used during the tests. Transfer learning is the name given to the approach to building a machine learning model with the use of pre-trained parameters to solve a problem. The effect of using transfer learning on the system has also been examined. According to the results obtained, the success rate of the web page classification system is **approximately 85%**. It is not observed that transfer learning has a significant contribution to the success rates. However, the use of transfer learning has reduced the consumed system resources [[3]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review#references).
 
 
 ###  2.4 Web Page classification using with Deep Neural Networks
 
 
-In this study, there are other options such as a convolutional neural network for text classification combination of multichannel neural networks or more complex solutions with RNN. For the real-time system that gathers webpages and works continuously in the background the simple and efficient class computation with accuracy is **95% [4]** .
+In this study, there are other options such as a convolutional neural network for text classification combination of multichannel neural networks or more complex solutions with RNN. For the real-time system that gathers webpages and works continuously in the background the simple and efficient class computation with accuracy is **95%** [[4]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review#references).
 
 
 ###  2.5 Automatic keyword extraction system for Thai website categorization system
@@ -95,13 +94,13 @@ In this study, there are other options such as a convolutional neural network fo
 
 In this research, categorized Thai text aim is to extract keywords, they have to understand the structure of the language. For Thai language, one of the challenges is word segmentation. While this study focuses on the automatic keyword extraction and categorization system, they use Inspica text analysis API to segment Thai sentences which outperforms the other services they have found.
 
-Thai website tested the various number of categories in which each word can be categorized to only one category until all of 34 categories. The average precision of the word belonging to only one category is only 72.61% because the vector of the bag of words will consist of the specific keywords only. The main point is that the accuracy after each word belonging to more than 18 categories is hardly increased and the **average precision is 85.61%**. The accuracy after that is increased but it highly consumes computation resources **[5]** .
+Thai website tested the various number of categories in which each word can be categorized to only one category until all of 34 categories. The average precision of the word belonging to only one category is only 72.61% because the vector of the bag of words will consist of the specific keywords only. The main point is that the accuracy after each word belonging to more than 18 categories is hardly increased and the **average precision is 85.61%**. The accuracy after that is increased but it highly consumes computation resources [[5]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review#references).
 
 
 ###  2.6 Website Categorization using with a thesaurus-based approach
 
 
-In this research work, we have developed an automated system which takes a list of websites and categorizes them into 7 different categories. system exploited the important features of the homepage such as the domain name, meta tag, title tag, heading tags, hyperlinks and the content to classify the websites. They have developed an efficient and effective algorithm whereby each website was given a score for each category and the scores were then compared to classify the websites. system yielded an **approximately accuracy of 95%** with the huge number of websites, search engines need to produce results which are both highly relevant and precise **[6]** .
+In this research work, we have developed an automated system which takes a list of websites and categorizes them into 7 different categories. system exploited the important features of the homepage such as the domain name, meta tag, title tag, heading tags, hyperlinks and the content to classify the websites. They have developed an efficient and effective algorithm whereby each website was given a score for each category and the scores were then compared to classify the websites. system yielded an **approximately accuracy of 95%** with the huge number of websites, search engines need to produce results which are both highly relevant and precise [[6]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review#references).
 
 
 ## Comparisons of Common Techniques
@@ -168,7 +167,7 @@ Pre-works methods like that:
 ## 3.Conclusion
 
 
-Natural language processing and machine learning both heavily rely on website classification. It offers a wide variety of application cases, from online store categorizations to health. Extraction of relevant material from websites (by eliminating unnecessary components) is a critical component of website classification, and for this task, specific machine learning models/methods can be implemented. A broad variety of machine learning models, from simple ones like SVM to more complicated ones like LSTM or transformer models, may be employed for text classification itself. Also, one of the distinctive features of our project is,we are planning to show content of websites to the users which means it's not going to be only a program or application. The application will have a user interface part and usage. We will associate both technical and user interface parts together **[7]** .
+Natural language processing and machine learning both heavily rely on website classification. It offers a wide variety of application cases, from online store categorizations to health. Extraction of relevant material from websites (by eliminating unnecessary components) is a critical component of website classification, and for this task, specific machine learning models/methods can be implemented. A broad variety of machine learning models, from simple ones like SVM to more complicated ones like LSTM or transformer models, may be employed for text classification itself. Also, one of the distinctive features of our project is,we are planning to show content of websites to the users which means it's not going to be only a program or application. The application will have a user interface part and usage. We will associate both technical and user interface parts together [[7]](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Literature-Review#references).
 
 
 
