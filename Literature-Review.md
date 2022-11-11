@@ -9,35 +9,35 @@ _Department of Computer Engineering and Software Engineering, University of Çan
 _Nov, 2022_
 
 
-# Abstract
+## Abstract
 
-# Öz
+## Öz
 
-# 1.Introduction
+## 1.Introduction
 
-# 2.Paper Recommendation Methods
+## 2.Paper Recommendation Methods
 
-##  2.1 Website Categorization with 8 different Machine Learning Techniques
+###  2.1 Website Categorization with 8 different Machine Learning Techniques
 
-##  2.2 Text classification of web based using with Turkish grammatical features
+###  2.2 Text classification of web based using with Turkish grammatical features
 
-##  2.3 Web Page classification using RNN
+###  2.3 Web Page classification using RNN
 
-##  2.4 Web Page classification using with Deep Neural Networks
+###  2.4 Web Page classification using with Deep Neural Networks
 
-##  2.5 Automatic keyword extraction system for Thai website categorization system
+###  2.5 Automatic keyword extraction system for Thai website categorization system
 
-##  2.6 Website Categorization using with a thesaurus-based approach
+###  2.6 Website Categorization using with a thesaurus-based approach
 
-# Comparisons of Common Techniques
+## Comparisons of Common Techniques
 
-# Open Issues and Challenges]()
+## Open Issues and Challenges]()
 
-# Incremental Dataset]()
+## Incremental Dataset]()
 
-# 3.Conclusion]()
+## 3.Conclusion]()
 
-# REFERENCES] ()
+## REFERENCES] ()
 
 [1] Aydın, K., (2020). Web içerik sınıflandırması için Makine öğrenmesi, İstanbul Teknik Üniversitesi, Bilgisayar Mühendisliği Bilimleri-Bilgisayar ve Kontrol, Aydın, 2020.
 [https://tez.yok.gov.tr/UlusalTezMerkezi/tezDetay.jsp?id=ElQL3k3qrpQhcsvMmA9ifA&no=NcwZqp-TcKOtiQd4GQjHKw]
