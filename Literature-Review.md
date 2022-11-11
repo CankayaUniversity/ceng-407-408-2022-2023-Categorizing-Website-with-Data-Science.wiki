@@ -52,10 +52,22 @@ The study aims to classify websites based on text using machine learning methods
 
 ## 2.Paper Recommendation Methods
 
+
 In this literature review, pre-works are divided into 6 categories according to the type of Machine Learning Algorithms used and their success rates.
 
 
 ###  2.1 Website Categorization with 8 different Machine Learning Techniques
+
+
+In this study, the data sets of **30 thousand websites** were categorized by passing through the preprocessing stages. These categories belong to **17 tags** and **8 different Machine Learning Techniques** were used; Logistic Regression, Support Vector Machines, Decision Trees, Random Forest, Naive Bayes, Neural Networks, Nearest Neighborhood and One vs. All. Each technique has been tested with cross validation. In the study, relations between classes against correlation and overfitting problems were also examined. The success rate of this study was** 84%**, and it was noted that the rate could be improved with deep learning and natural language processing techniques. However, this study analyzed experimental results according to the different Machine Learning Techniques as given in Figure 1.1 **[1]**.
+
+
+![image](https://user-images.githubusercontent.com/74555279/201429924-07b3e528-4265-4041-b041-5f8c2d8fc938.png)
+
+
+                                                                  Figure 1.1
+2.2 Text classification of web based using with T
+
 
 ###  2.2 Text classification of web based using with Turkish grammatical features
 
