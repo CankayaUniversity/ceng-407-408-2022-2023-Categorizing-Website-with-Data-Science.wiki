@@ -200,7 +200,7 @@ This report's suggestion for categorizing web pages automatically is based on mo
 This includes extracting the textual, natural language content from the web page and using natural language processing methods to encode the document as a feature vector. The approach utilized in this report is briefly described in this subsection.
 
 
-![](#heading=h.tt84lmzef7dv)
+![](https://docs.google.com/document/d/1xR2Q98qCdVLTO_gyJln4MLRgPzkfupoT/edit#heading=h.tt84lmzef7dv)
 
 
 
