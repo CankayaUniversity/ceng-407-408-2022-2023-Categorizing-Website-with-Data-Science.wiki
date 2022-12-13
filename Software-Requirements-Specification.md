@@ -14,7 +14,7 @@ For SRS documentation
 
 
                                                                                         
-## **ÇANKAYA UNIVERSITY**
+# **ÇANKAYA UNIVERSITY**
 
 ##       **WebAI**
 
@@ -26,6 +26,7 @@ For SRS documentation
 
 
 ##             Team Members 
+
     * [Beril Erken](https://github.com/berilerken) ­     201928015  
 
     * [Gözde Ataç](https://github.com/gozdeatac)­        201911010
