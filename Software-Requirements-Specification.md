@@ -12,7 +12,7 @@ For SRS documentation
 
 # **Software Requirements Specification**
 
-![](https://docs.google.com/document/d/1xR2Q98qCdVLTO_gyJln4MLRgPzkfupoT/edit#heading=h.tt84lmzef7dv)
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Ftr.wikipedia.org%2Fwiki%2F%25C3%2587ankaya_%25C3%259Cniversitesi&psig=AOvVaw3HXVCDY5o9s1jP2XsuZ0Hv&ust=1671023415271000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCJiF_7vV9vsCFQAAAAAdAAAAABAD)
 
                                                                                         
 **ÇANKAYA UNIVERSITY**
