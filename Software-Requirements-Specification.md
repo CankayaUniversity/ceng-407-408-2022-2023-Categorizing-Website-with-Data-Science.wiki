@@ -44,6 +44,64 @@ _Final Project_
 _Fall 202_
 
 
+----------------------------------------------------------------------------------------
+
+## CONTENTS
+
+
+Introduction -------------------------------------2
+
+Problem Definition -------------------------------2
+
+System Overview ----------------------------------3
+
+Definitions, Acronyms, and Abbreviations ---------4
+
+Assumptions and Dependencies ---------------------5
+
+Overall Description ------------------------------5
+
+Product Functions --------------------------------6
+
+Use­Case Model Survey -----------------------------7
+
+Interfaces --------------------------------------12
+
+User Interfaces ---------------------------------12
+
+Hardware Interfaces -----------------------------16
+
+Software Interfaces -----------------------------16
+
+Communications Interfaces -----------------------17
+
+Constraints -------------------------------------17
+
+Specific Requirements ---------------------------18
+
+Functional Requirements -------------------------18
+
+System and Web Page Requirements ----------------18
+
+Non­Functional Requirements ----------------------20
+
+Usability ---------------------------------------20
+
+Reliability -------------------------------------20
+
+Performance -------------------------------------20
+    
+Supportability ----------------------------------21
+
+Data Model and Description ----------------------21
+
+Activity Diagram --------------------------------23
+
+Data Science Lifecycle --------------------------24
+
+References --------------------------------------25
+
+
 
 
 
