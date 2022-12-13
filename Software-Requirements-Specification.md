@@ -29,14 +29,12 @@ For SRS documentation
 
 ##             Team Members 
 
-    * [Beril Erken](https://github.com/berilerken) ­     
-      201928015  
+    - [Beril Erken](https://github.com/berilerken)
+[Beril Erken](https://github.com/berilerken) ­    201928015  
 
-    * [Gözde Ataç](https://github.com/gozdeatac)­        
-      201911010
+    - [Gözde Ataç](https://github.com/gozdeatac)­       201911010
 
-    * [Yasmin Çınar](https://github.com/yasuolina) ­     
-      201928009
+    - [Yasmin Çınar](https://github.com/yasuolina) ­    201928009
 
 
 _ÇANKAYA University­ Department of Computer Engineering & Software Engineering_
