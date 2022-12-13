@@ -11,7 +11,6 @@ For SRS documentation
 ----------------------------------------------------------------------
 
 # **Software Requirements Specification**
-
 ![](https://tr.wikipedia.org/wiki/%C3%87ankaya_%C3%9Cniversitesi#/media/Dosya:%C3%87ankaya_%C3%9Cniversitesi_logo.png)
 
                                                                                         
