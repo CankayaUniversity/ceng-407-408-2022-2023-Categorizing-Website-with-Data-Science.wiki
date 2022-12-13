@@ -55,11 +55,11 @@ _Fall 202_
 
 [System Overview](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#system-overview) ----------------------------------3
 
-Definitions, Acronyms, and Abbreviations ---------4
+[Definitions, Acronyms, and Abbreviations](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#definitions-acronyms-and-abbreviations) ---------4
 
-Assumptions and Dependencies ---------------------5
+[Assumptions and Dependencies](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#assumptions-and-dependencies) ---------------------5
 
-Overall Description ------------------------------5
+[Overall Description](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#overall-description) ------------------------------5
 
 Product Functions --------------------------------6
 
