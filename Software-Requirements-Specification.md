@@ -14,11 +14,11 @@ For SRS documentation
 
 
                                                                                         
-**## ÇANKAYA UNIVERSITY**
+** ## ÇANKAYA UNIVERSITY**
 
-**##     WebAI**
+** ##     WebAI**
 
-**## Web Categorization with Data Science**
+** ## Web Categorization with Data Science**
 
 ### Sevgi Koyuncu Tunç Supervisor
 
