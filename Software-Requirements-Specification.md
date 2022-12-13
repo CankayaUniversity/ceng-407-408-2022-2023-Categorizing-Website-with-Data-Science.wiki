@@ -14,33 +14,32 @@ For SRS documentation
 
 
                                                                                         
-###      **ÇANKAYA UNIVERSITY**
+     **ÇANKAYA UNIVERSITY**
 
 ##            **WebAI**
 
 ##  **Web Categorization with Data Science**
 
+  
+[Sevgi Koyuncu Tunç](sevgik@cankaya.edu.tr)          Supervisor
 
-
-### Sevgi Koyuncu Tunç Supervisor
-
-### Nurdan Saran Co-Supervisor
+[Nurdan Saran](http://academic.cankaya.edu.tr/~buz/)  Co-Supervisor
 
 
 ##             Team Members 
 
-    - [Beril Erken](https://github.com/berilerken)     201928015  
+    - [Beril Erken](https://github.com/berilerken)      201928015  
 
-    - [Gözde Ataç](https://github.com/gozdeatac)       201911010
+    - [Gözde Ataç](https://github.com/gozdeatac)      201911010
 
-    - [Yasmin Çınar](https://github.com/yasuolina) ­    201928009
+    - [Yasmin Çınar](https://github.com/yasuolina) ­    201928009 
 
 
 
 
 _ÇANKAYA University­ Department of Computer Engineering & Software Engineering_
 
-_Final Project _
+_Final Project_
 
 _Fall 202_
 
