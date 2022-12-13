@@ -49,11 +49,11 @@ _Fall 202_
 ## CONTENTS
 
 
-Introduction -------------------------------------2
+[Introduction](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#introduction) -------------------------------------2
 
-Problem Definition -------------------------------2
+[Problem Definition](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#problem-definition) -------------------------------2
 
-System Overview ----------------------------------3
+[System Overview](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#system-overview) ----------------------------------3
 
 Definitions, Acronyms, and Abbreviations ---------4
 
