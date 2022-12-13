@@ -147,24 +147,60 @@ The requirements and interfaces planned for the web system we have designed are 
 
 
 
+## Definitions, Acronyms, and Abbreviations
+
+
+The document contains words and abbreviations related to computer science. The terms and abbreviations are the following ones:
+
+
+**GLOSSARY | DEFINITION**
+
+Deep Learning | A machine learning method that stimulates the neural network in  human brain
+
+Python | One of the most commonly used programming languages.
+
+NLP | Natural Language Processing
+
+Autoencoder | The core part of the neural network system that is used in deep learning.
+
+Classifier | An algorithm used in Statistics and Machine Learning areas to divide the data in two or more classes.
+
+Word2Vec | A matrix representation of words and their meaning similarities.
+
+Kernel | The lowest level of easily replaceable software that interfaces with the hardware in your computer.
+
+IEEE | Institute of Electrical and Electronics Engineers
+
+API | Application Program Interface
+
+Tokenizer | A component that breaks up a sequence of string into pieces such as words, phrases, symbols and other elements called tokens.
 
 
 
+## Assumptions and Dependencies
+
+
+● The prediction algorithm is for the Turkish URL address.
+
+● The interface of the resulting system will be easy to use and accessible without a time or location constraint.
+
+● The user must have Google Chrome as a Web Browser.
+
+● The application requires a stable network connection because of network access for the web engine.
 
 
 
+## Overall Description
 
 
+In this work, the subject of how automatic web page categorization using machine learning and natural language processing methods for text classification may be handled. A few techniques for classifying texts using machine learning and natural language processing are investigated. 
+A general approach to automatically categorizing online pages is suggested from this and tested on actual web pages.
+
+This report's suggestion for categorizing web pages automatically is based on modern techniques for doing automatic text classification.
+This includes extracting the textual, natural language content from the web page and using natural language processing methods to encode the document as a feature vector. The approach utilized in this report is briefly described in this subsection.
 
 
-
-
-
-
-
-
-
-
+![](#heading=h.tt84lmzef7dv)
 
 
 
