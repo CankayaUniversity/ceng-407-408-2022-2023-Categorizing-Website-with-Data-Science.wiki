@@ -14,7 +14,7 @@ For SRS documentation
 
 
                                                                                         
-     **ÇANKAYA UNIVERSITY**
+**ÇANKAYA UNIVERSITY**
 
 ##            **WebAI**
 
