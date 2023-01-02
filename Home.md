@@ -23,5 +23,5 @@ Welcome to the ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science wik
 
 * [Project Web Page](https://webaitr.wixsite.com/webai)
 
-* [Software Design Document]()
+* [Software Design Document](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Design-Document)
 
