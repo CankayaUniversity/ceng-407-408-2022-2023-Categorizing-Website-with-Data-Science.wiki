@@ -83,15 +83,15 @@ _Fall 202_
 
 [System and Web Page Requirements](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#functional-requirements) ----------------18
 
-Non­Functional Requirements ----------------------20
+[Non­Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#nonfunctional-requirements) ----------------------20
 
-Usability ---------------------------------------20
+[Usability](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#nonfunctional-requirements) ---------------------------------------20
 
-Reliability -------------------------------------20
+[Reliability](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#nonfunctional-requirements) -------------------------------------20
 
-Performance -------------------------------------20
+[Performance](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#nonfunctional-requirements) -------------------------------------20
     
-Supportability ----------------------------------21
+[Supportability](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#nonfunctional-requirements) ----------------------------------21
 
 Data Model and Description ----------------------21
 
