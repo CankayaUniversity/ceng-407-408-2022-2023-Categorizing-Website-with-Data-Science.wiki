@@ -93,11 +93,11 @@ _Fall 202_
     
 [Supportability](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#nonfunctional-requirements) ----------------------------------21
 
-Data Model and Description ----------------------21
+[Data Model and Description](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#-data-model-and-description) ----------------------21
 
-Activity Diagram --------------------------------23
+[Activity Diagram](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#-data-model-and-description) --------------------------------23
 
-Data Science Lifecycle --------------------------24
+[Data Science Lifecycle](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#-data-model-and-description) --------------------------24
 
 References --------------------------------------25
 
