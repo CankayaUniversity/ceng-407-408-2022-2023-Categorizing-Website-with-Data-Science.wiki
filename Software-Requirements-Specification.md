@@ -69,11 +69,11 @@ _Fall 202_
 
 [User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#interfaces) ---------------------------------12
 
-Hardware Interfaces -----------------------------16
+[Hardware Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#software-interfaces) -----------------------------16
 
-Software Interfaces -----------------------------16
+[Software Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#software-interfaces) -----------------------------16
 
-Communications Interfaces -----------------------17
+[Communications Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#software-interfaces) -----------------------17
 
 Constraints -------------------------------------17
 
