@@ -79,9 +79,9 @@ _Fall 202_
 
 [Specific Requirements](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#specific-requirements) ---------------------------18
 
-Functional Requirements -------------------------18
+[Functional Requirements](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#functional-requirements) -------------------------18
 
-System and Web Page Requirements ----------------18
+[System and Web Page Requirements](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#functional-requirements) ----------------18
 
 Non­Functional Requirements ----------------------20
 
