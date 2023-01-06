@@ -65,9 +65,9 @@ _Fall 202_
 
 [Use­Case Model Survey](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#use-case-model-survey) -----------------------------7
 
-Interfaces --------------------------------------12
+[Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#interfaces) --------------------------------------12
 
-User Interfaces ---------------------------------12
+[User Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#interfaces) ---------------------------------12
 
 Hardware Interfaces -----------------------------16
 
