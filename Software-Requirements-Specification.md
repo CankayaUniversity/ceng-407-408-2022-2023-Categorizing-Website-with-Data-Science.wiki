@@ -75,9 +75,9 @@ _Fall 202_
 
 [Communications Interfaces](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#software-interfaces) -----------------------17
 
-Constraints -------------------------------------17
+[Constraints](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#specific-requirements) -------------------------------------17
 
-Specific Requirements ---------------------------18
+[Specific Requirements](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#specific-requirements) ---------------------------18
 
 Functional Requirements -------------------------18
 
