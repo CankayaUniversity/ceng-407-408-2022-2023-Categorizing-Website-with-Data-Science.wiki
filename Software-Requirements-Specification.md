@@ -63,7 +63,7 @@ _Fall 202_
 
 [Product Functions](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#product-functions) --------------------------------6
 
-Use­Case Model Survey -----------------------------7
+[Use­Case Model Survey](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Software-Requirements-Specification#use-case-model-survey) -----------------------------7
 
 Interfaces --------------------------------------12
 
@@ -219,7 +219,7 @@ ID | Function | Description
 7 | View the system details | User press the “About” button and system will return the system details
 
 
-* # *Use Case Model Survey*
+* ## **Use Case Model Survey**
 
 This section includes use case diagrams and their detailed descriptions of the functions that are mentioned in section 2.1.
 
