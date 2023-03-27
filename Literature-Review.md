@@ -189,3 +189,5 @@ Natural language processing and machine learning both heavily rely on website cl
 
 [7] https://medium.com/website-categorization/website-categorization-api-ca6c3e0f6c4d
 
+[8] https://medium.com/@toprakucar/bert-modeli-ile-t%C3%BCrk%C3%A7e-metinlerde-s%C4%B1n%C4%B1fland%C4%B1rma-yapmak-260f15a65611
+
