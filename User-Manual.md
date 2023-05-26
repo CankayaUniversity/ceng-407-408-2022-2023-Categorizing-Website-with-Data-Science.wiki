@@ -29,7 +29,8 @@ c) For program run: connect the internet on your device and run the project.
 
 On the home page, such a screen welcomes the user. In the sidebar section, it is possible to access the project scope and our github link with the about and github buttons. Each button has been used in accordance with its function.
 
-![Ekran Görüntüsü (2)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/assets/74555279/a9cb7792-dd54-49a1-8145-b02263f8bfe9)
+
+![Ekran Görüntüsü (3)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/assets/74555279/bf032d36-4ca5-4fd1-afda-dd03c2dc6302)
 
 
 
@@ -39,7 +40,8 @@ In our WebAI project, which functions as a search engine with the search bar, th
 
 If the user enters a link with the wrong extension, "_invalid URL_" or if it is blank, "_please enter the URL_", user-friendly messages appear.
 
-![Ekran Görüntüsü (3)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/assets/74555279/04078878-468f-4052-8665-54aa4ea2a24b)
+![Ekran Görüntüsü (2)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/assets/74555279/f758649c-ed38-4e39-a09f-14fca6b9b457)
+
 
 
 In our project, the URL links in the dataset in **.csv** format have been trained and tested, and the success rate may vary. 
