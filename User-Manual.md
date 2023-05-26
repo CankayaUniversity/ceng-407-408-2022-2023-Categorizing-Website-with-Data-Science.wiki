@@ -24,3 +24,7 @@ c) For program run: connect the internet on your device and run the project.
 
 
 ## User Manual
+
+### Home Page
+
+On the home page, such a screen welcomes the user. In the sidebar section, it is possible to access the project scope and our github link with the about and github buttons. Each button has been used in accordance with its function.
