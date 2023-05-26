@@ -28,3 +28,14 @@ c) For program run: connect the internet on your device and run the project.
 ### Home Page
 
 On the home page, such a screen welcomes the user. In the sidebar section, it is possible to access the project scope and our github link with the about and github buttons. Each button has been used in accordance with its function.
+
+
+### Search Bar
+
+In our WebAI project, which functions as a search engine with the search bar, the category of each link that starts with **https://** is displayed to the user as shown below if search or enter is pressed.
+
+If the user enters a link with the wrong extension, "_invalid URL_" or if it is blank, "_please enter the URL_", user-friendly messages appear.
+
+
+In our project, the URL links in the dataset in **.csv** format have been trained and tested, and the success rate may vary. 
+The link [https://webonline.cankaya.edu.tr/](https://webonline.cankaya.edu.tr/) can be used to test its accuracy.
