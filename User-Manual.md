@@ -19,7 +19,7 @@ a) Open the folder and get the  zip folder and open project with ‘.zip’ file
 
 b) For emulator run: Select a emulator device.
 
-c) For program run: connect the internet on your device and open the project.
+c) For program run: connect the internet on your device and run the project.
 
 
 
