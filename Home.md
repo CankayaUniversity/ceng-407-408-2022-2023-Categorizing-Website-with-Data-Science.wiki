@@ -32,3 +32,5 @@ Welcome to the ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science wik
 * [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Project-Test-Plan)
 
 * [Project Midterm Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Project-Midterm-Presentation)
+
+* [User Manual]()
