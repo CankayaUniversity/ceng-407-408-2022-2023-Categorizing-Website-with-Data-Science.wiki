@@ -7,6 +7,6 @@
 ***
 
 
-**## Installation Manual**
+## * Installation Manual*
 
-**## User Manual**
+## * User Manual*
