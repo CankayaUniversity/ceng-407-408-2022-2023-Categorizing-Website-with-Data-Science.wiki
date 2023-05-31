@@ -27,6 +27,8 @@
 
 **_To view all documentation in a single pdf file, you can download it here_**
 
+**Note:** Project Report included Literature Review, SRS and SDD documentations therefore these documentations are not included in the merge. and project presentations are in ppt format and accessible from [Project Presentations](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Project-Presentations). These presentations are also not included in the merge.
+
 
 
 
