@@ -37,4 +37,4 @@ Welcome to the ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science wik
 
 * [All Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/All-Report)
 
-* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/All-Report)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Project-Poster)
