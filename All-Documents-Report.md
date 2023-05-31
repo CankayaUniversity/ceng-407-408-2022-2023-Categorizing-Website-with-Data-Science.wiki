@@ -23,6 +23,9 @@
   10. [Project Presentations](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/wiki/Project-Presentations)
 
 
+-----------------------------------------------------
+
+**_To view all documentation in a single pdf file, you can download it here_**
 
 
 
