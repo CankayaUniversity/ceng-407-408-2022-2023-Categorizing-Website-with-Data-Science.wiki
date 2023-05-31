@@ -1,4 +1,4 @@
-* _This documentation contains all the files in the Github wiki of each stage completed during the project process. _
+* _This documentation contains all the files in the Github wiki of each stage completed during the project process._
   
   These files are:
 
