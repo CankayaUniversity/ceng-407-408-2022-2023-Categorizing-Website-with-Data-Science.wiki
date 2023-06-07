@@ -3,4 +3,4 @@
 
 * [Project Presentation 408-1.pdf](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Categorizing-Website-with-Data-Science/files/11616278/WebAI.Midterm.pdf)
 
-* [Project Presentation 408-2] (https://prezi.com/view/HsEomSvmThg4Xf4J5ZON/)
+* [Project Presentation 408-2](https://prezi.com/view/HsEomSvmThg4Xf4J5ZON/)
